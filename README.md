@@ -70,7 +70,6 @@ Research-oriented multimodal AI system combining satellite imagery, deep learnin
 
 🌐 [Live Demo](https://land-verification.onrender.com/)
 
-📄 [Research Paper](https://github.com/chmounikaxyz-ui/land-verification/blob/main/MY_PAPER.pdf)
 
 ### 🛡️ Computer Vision & Intelligent Surveillance
 
@@ -94,11 +93,6 @@ Digital platform connecting construction workers and employers through smart hir
 
 ### 🌍 Social Impact
 
-**7. SAHAY – Disaster Management Solution**
-
-A disaster management concept focused on improving communication between affected communities, volunteers and emergency response authorities.
-
----
 
 ## 🏆 Achievements & Recognition
 
