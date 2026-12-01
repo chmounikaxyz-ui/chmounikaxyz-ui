@@ -1,5 +1,5 @@
 
-# 👋 Hi, I'm Mounika!
+# 👋 Hi, I'm Chennuboina Mounika!
 
 ### Building technology that solves real-world problems.
 
