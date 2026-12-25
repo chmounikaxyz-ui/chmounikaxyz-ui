@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Chennuboina Mounika, AI and ML enthusiast and full-stack developer">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f0c29"/><stop offset=".55" stop-color="#302b63"/><stop offset="1" stop-color="#5b2a86"/></linearGradient>
+<linearGradient id="ln" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+</defs>
+<style>
+text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+.n{animation:p 3s ease-in-out infinite}.b{animation-delay:1s}.c{animation-delay:2s}
+@keyframes p{0%,100%{opacity:.35}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.n{animation:none}}
+</style>
+<rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+<g stroke="#a5b4fc" stroke-opacity=".35" stroke-width="1.5" fill="none">
+<path d="M900 70L1000 130L900 190L1000 250M900 70L1000 250M900 190L1000 130L1100 160L1000 250M900 250L1000 130M900 250L1000 250"/>
+</g>
+<g fill="#22d3ee"><circle class="n" cx="900" cy="70" r="9"/><circle class="n b" cx="900" cy="190" r="9"/><circle class="n c" cx="900" cy="250" r="9"/></g>
+<g fill="#c084fc"><circle class="n c" cx="1000" cy="130" r="11"/><circle class="n" cx="1000" cy="250" r="11"/></g>
+<circle class="n b" cx="1100" cy="160" r="14" fill="#f472b6"/>
+<text x="70" y="115" fill="#a5b4fc" font-size="24" letter-spacing="3">HI, I'M</text>
+<text x="70" y="178" fill="#fff" font-size="52" font-weight="700">Chennuboina Mounika</text>
+<rect x="72" y="200" width="140" height="5" rx="2.5" fill="url(#ln)"/>
+<text x="70" y="248" fill="#e0e7ff" font-size="25">AI &amp; ML Enthusiast  •  Full-Stack Developer</text>
+</svg>

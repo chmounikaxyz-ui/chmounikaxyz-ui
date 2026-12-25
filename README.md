@@ -1,121 +1,100 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Chennuboina Mounika, AI and ML enthusiast and full-stack developer" width="100%">
+</p>
 
-# 👋 Hi, I'm Chennuboina Mounika!
+<p align="center">
+  <a href="https://www.linkedin.com/in/chennuboina-mounika/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <img src="https://img.shields.io/badge/Vijayawada-India-5b2a86?style=for-the-badge" alt="Vijayawada, India">
+  <img src="https://img.shields.io/badge/3x-1st_Prize-f59e0b?style=for-the-badge" alt="Three first prizes">
+</p>
 
-### Building technology that solves real-world problems.
+I'm a B.Tech student at NRI University who builds AI-powered web apps for real problems: safer borders, land screening, fairer construction work and clearer money agreements.
 
-I'm a B.Tech student passionate about Artificial Intelligence, Machine Learning, Generative AI, Full-Stack Development and emerging technologies.
+## 🚀 Featured Projects
 
-I enjoy transforming innovative ideas into practical applications, exploring new technologies and developing solutions that create meaningful real-world impact.
+<table>
+<tr>
+<td width="50%" valign="top">
 
----
+### 🛡️ BorderVision AI
+Video analytics for border surveillance: intrusion and suspicious activity detection.
 
-## 🚀 Areas of Interest
+`YOLOv8` `OpenCV` `FastAPI` `React`
 
-- Artificial Intelligence & Generative AI
-- Machine Learning & Deep Learning
-- Computer Vision
-- Full-Stack Web Development
-- Geospatial AI & Remote Sensing
-- Emerging Technologies and Research
+[Live demo](https://border-surveillance-fsj7.onrender.com/) · [Code](https://github.com/chmounikaxyz-ui/BORDER_SURVEILLANCE)
 
----
+</td>
+<td width="50%" valign="top">
 
-## 💻 Technical Skills
+### 🛰️ Land Verification & Valuation
+Research prototype that screens plots using aerial imagery, map data and documents.
 
-**Programming Languages**
-- Python | Java | JavaScript | TypeScript
+`Deep Learning` `Geospatial` `TypeScript` `Python`
 
-**Frontend Development**
-- React.js | HTML5 | CSS3
+[Live demo](https://land-verification.onrender.com/) · [Code](https://github.com/chmounikaxyz-ui/land-verification)
 
-**Backend Development**
-- Node.js
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-**AI & Machine Learning**
-- Machine Learning | Deep Learning
-- Generative AI | Computer Vision
+### 🗣️ BoliProof
+Voice-first, offline-ready record of everyday money agreements in Telugu, Hindi and English.
 
-**Tools & Platforms**
-- Git | GitHub | VS Code
+`React` `PWA` `Web Speech API` `Supabase`
 
----
+[Code](https://github.com/chmounikaxyz-ui/BoliProof)
 
-## 🌟 Featured Projects
+</td>
+<td width="50%" valign="top">
 
-### 🤖 Artificial Intelligence & Generative AI
+### 🏗️ Building Dreams
+Connects clients with skilled construction workers: nearby search, chat, voice calls and hiring.
 
-**1. Generative UI Studio**
+`Next.js` `Prisma` `WebRTC` `Tailwind`
 
-AI-powered platform that transforms natural language prompts into interactive user interfaces.
+[Live demo](https://building-dreams.onrender.com/) · [Code](https://github.com/chmounikaxyz-ui/Building-dreams)
 
-🔗 [Live Demo](https://generative-ui-studio.onrender.com/)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-**2. FoodAnalysis**
+### 🥗 Nru (FoodAnalysis)
+Photo-based meal analysis and nutrition tracking, with local AI and a cloud fallback.
 
-AI-powered food analysis platform providing nutrition insights and personalized recommendations.
+`React` `Express` `Gemini` `Ollama`
 
-🔗 [GitHub Repository](https://github.com/chmounikaxyz-ui/FoodAnalysis)
+[Live demo](https://foodanalysis-0uoa.onrender.com/) · [Code](https://github.com/chmounikaxyz-ui/FoodAnalysis)
 
-**3. BoliProof**
+</td>
+<td width="50%" valign="top">
 
-AI-powered content verification project focused on identifying and preventing misinformation.
+### ✨ Generative UI Studio
+Turns a plain-language prompt into an interactive React interface.
 
-### 🛰️ AI Research & Geospatial Intelligence
+`React` `TypeScript` `Gemini` `Recharts`
 
-**4. AI-Based Land Verification & Property Valuation**
+[Live demo](https://generative-ui-studio.onrender.com/) · [Code](https://github.com/chmounikaxyz-ui/Generative-UI-studio)
 
-Research-oriented multimodal AI system combining satellite imagery, deep learning and geospatial analysis for land verification, encroachment detection and property valuation.
+</td>
+</tr>
+</table>
 
-🔗 [GitHub Repository](https://github.com/chmounikaxyz-ui/land-verification)
+## 🏆 Achievements
 
-🌐 [Live Demo](https://land-verification.onrender.com/)
+- 🥇 **Code Quest:** 1st place among 100 teams, through four elimination rounds
+- 🥇 **Prompt War:** 1st place for the application I built
+- 🥇 **Generative AI Poster Presentation:** 1st prize
 
+## 🧰 Tech Stack
 
-### 🛡️ Computer Vision & Intelligent Surveillance
+<p>
+  <img src="https://skillicons.dev/icons?i=py,java,js,ts,react,nextjs,nodejs,express,fastapi,pytorch,opencv,tailwind,prisma,supabase,git,github,vscode&perline=9" alt="Python, Java, JavaScript, TypeScript, React, Next.js, Node.js, Express, FastAPI, PyTorch, OpenCV, Tailwind CSS, Prisma, Supabase, Git, GitHub, VS Code">
+</p>
 
-**5. BorderVision AI – Intelligent Video Analytics**
+## 🌱 Exploring
 
-AI-based video analytics platform designed for border surveillance, intrusion detection, suspicious activity monitoring and intelligent security operations.
+Generative AI · Computer Vision · Geospatial AI & Remote Sensing
 
-🔗 [GitHub Repository](https://github.com/chmounikaxyz-ui/BORDER_SURVEILLANCE)
-
-🌐 [Live Demo](https://border-surveillance-fsj7.onrender.com/)
-
-### 🌐 Full-Stack Development
-
-**6. Building Dreams**
-
-Digital platform connecting construction workers and employers through smart hiring, communication and workforce management features.
-
-🔗 [GitHub Repository](https://github.com/chmounikaxyz-ui/Building-dreams)
-
-🌐 [Live Demo](https://building-dreams.onrender.com/)
-
-### 🌍 Social Impact
-
-
-## 🏆 Achievements & Recognition
-
-- 🥇 **1st Prize – Code Quest:** Secured first place after competing through four elimination rounds among 100 teams.
-- 🥇 **1st Prize – Prompt War:** Built an application and secured first place.
-- 🥇 **1st Prize – Generative AI Poster Presentation.**
-
----
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=chmounikaxyz-ui&show_icons=true&theme=transparent)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=chmounikaxyz-ui&layout=compact&theme=transparent)
-
----
-
-## 🤝 Let's Connect
-
-💼 [LinkedIn](https://www.linkedin.com/in/chennuboina-mounika/)
-
-💻 [GitHub](https://github.com/chmounikaxyz-ui)
-
----
-
-### ✨ Think beyond boundaries. Build with purpose. Innovate for impact.
+<p align="center"><b>✨ Think beyond boundaries ✨</b></p>
